@@ -4,6 +4,27 @@ Using the joystick on the VR controllers, the player moves at a constant velocit
 - Teleportation \
 Aiming a raycast to the ground and pressing a trigger will instantly teleport the player to that point. This is done through XR Interaction Toolkit's teleport interaction layer.
 
+# Locomotion Manager
+The LocomotionManager script contains a function called "SwitchLocomotion" and is referenced by the settings menu to switch between continuous and teleportation movement types.
+- ## Parameters
+  - Teleportation Provider 
+  - Continuous Move Provider
+
+# Activate Teleportation Ray
+ On update, the ActivateTeleportationRay script checks if the correct parameters are set to display the teleportation rays. The settings menu will toggle the boolean "enable" when switching between movement types.
+- ## Parameters
+  - Left Activate
+  - Right Activate
+  - Left Cancel
+  - Right Cancel
+  - Enable
+- ## Conditions for Rays to display
+  - Left Activate > 0.1
+  - Right Activate > 0.1
+  - Left Cancel = false
+  - Right Cancel = false
+  - Enable = true
+
 # Interaction
 The player interacts with objects in the environment through two different means, each activated on trigger pull. Both of these interaction methods bring the currently selected object to the same location in the player's hand. This can be modified with an attach point<sup>1</sup>.
 - Direct \
