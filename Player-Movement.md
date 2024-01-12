@@ -1,1 +1,3 @@
-temp
+# Movement
+- Continuous
+- Teleportation
