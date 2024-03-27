@@ -1,0 +1,1 @@
+Was able to add an elevator with working animations. These include sliding open and closing doors as well as rising once the player steps inside to lead them to the end of the scenario. this leads to an area that will display the scores of the player as well as every picture the player took with a scroll system so they can view each one. 
