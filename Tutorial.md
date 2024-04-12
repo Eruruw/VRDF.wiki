@@ -1,0 +1,1 @@
+Tutorial level added, detailing how the important items work along with various areas that can be used to play with the items and experiment before the player goes into the scenario
