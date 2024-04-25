@@ -27,6 +27,7 @@ Stats page goes here
 Settings goes here
 
 ## Scenes
+loading goes here  
 tutorial goes here  
 office goes here
 
@@ -45,5 +46,13 @@ camera goes here
 elevator goes here  
 in scene stat page goes here
 
-# Camera Example (temp)
+## Additional Functionality
+
+### Player Preference
+player prefs go here
+
+### Score Exporting
+exports page goes here
+
+# Camera Example (temp example)
 [https://github.com/Eruruw/VRDF/wiki/Camera-Object](Camera-Object)
