@@ -55,4 +55,4 @@ player prefs go here
 exports page goes here
 
 # Camera Example (temp example)
-[https://github.com/Eruruw/VRDF/wiki/Camera-Object](Camera-Object)
+[Camera Object](Camera-Object)
