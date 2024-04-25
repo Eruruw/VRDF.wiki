@@ -7,5 +7,16 @@ VRDF is short for Virtual Reality Digital Forensics. It is meant to be used as a
 VRDF runs in Unity VR. It is made using Windows OS, but has limited functionality on Linux as well through Unity. Most VR headsets are supported, with the HTC Vive being used for development.
 
 # Table of Contents
-## Camera
+## Starting the Game
+### Main Menu
+Main menu page goes here
+### User Select
+User selection goes here
+User and password creation goes here
+### User Page
+Scene select goes here
+Stats page goes here
+Settings goes here
+
+# Camera Example (temp)
 [https://github.com/Eruruw/VRDF/wiki/Camera-Object](Camera-Object)
