@@ -43,3 +43,18 @@ The cart movement is calculated by getting the initial angle of rotation when a 
         }
     }
 
+    void FixedUpdate()
+    {
+        if (grabInteractable.isSelected)
+        {
+
+            float newHandYRotation = interactor.transform.rotation.eulerAngles.y;
+            float YRotation = (initalCartYRotation - (initialHandYRotation - newHandYRotation));
+
+            Quaternion newRotation = Quaternion.Euler(0, YRotation, 0);
+            transform.rotation = Quaternion.Slerp(transform.rotation, newRotation, Time.fixedDeltaTime * rotationDampening);
+        }
+    }
+
+
+
