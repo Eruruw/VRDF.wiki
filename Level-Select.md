@@ -1,6 +1,8 @@
 
 # Menu Buttons
 Uses the player's raycast object to click a button. When a button is clicked, the respective Load<Scene>Async() function will be run.
+
+# Functionality
 ```c#
 using System.Collections;
 using System.Collections.Generic;
