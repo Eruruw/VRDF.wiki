@@ -16,7 +16,22 @@ Evidence must be placed inside a bag and on the cart to be scored.
 
 ![image](https://github.com/Eruruw/VRDF/assets/75499405/665cb19e-3bb1-4801-b4b1-825fe62f62bc)
 
-* ## Cart Movement
+* ## Object Placement
+  * ### TriggerZone
+    ![image](https://github.com/Eruruw/VRDF/assets/75499405/68d0710a-75a8-4cf5-aeff-407a3e8ea83b)
+   
+   * ### Functionality
+     There are trigger zones in each bucket of the cart which detect when an object is placed inside the cart. 
+     When an object is placed into the cart there are a series of events that happen:
+     * A check happens that insures the objects tag is set to "Interactable"
+     * Another check makes sure the object is not already in the list, objectsInCart, and it is not being held
+     * If those checks pass, then the object is added to the list, objectsInCart
+     * The object's parent is set to the cart 
+     * The object is set to Kinematic so that physics does not affect it 
+     * If the object is a Bag, then the variable, numberOfBagsInCart, on the ScoreTracker is incremented by 1
+   
+
+* ## Movement
    The cart movement is calculated by getting the initial angle of rotation when a player grabs the cart, then while grabbing the cart, the change in 
    rotation is added to the rotation of the cart. Also, the colliders for all objects inside the cart are turned off to improve performance.
 
