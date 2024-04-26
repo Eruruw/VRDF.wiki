@@ -51,7 +51,7 @@ using UnityEngine.SceneManagement;
             float elapsedTime = Time.time - startTime;
             float remainingTime = loadingDelay - elapsedTime;
 
-            //Update sliderD
+            //Update slider
             float progress = Mathf.Clamp01(remainingTime / loadingDelay);
             loadingSlider.value = 1 - progress;
             if (remainingTime <= 0)
