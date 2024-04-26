@@ -1,7 +1,6 @@
-![Screenshot (62)](https://github.com/Eruruw/VRDF/assets/80413912/0a7f815f-d29a-422c-b193-eb849c6c2578)
 
 # Menu Buttons
-Uses the player's raycast object to click a button, activating the event script.
+Uses the player's raycast object to click a button. When a button is clicked, the respective Load<Scene>Async() function will be run.
 ```c#
 using System.Collections;
 using System.Collections.Generic;
