@@ -16,10 +16,11 @@ Evidence must be placed inside a bag and on the cart to be scored.
 
 ![image](https://github.com/Eruruw/VRDF/assets/75499405/665cb19e-3bb1-4801-b4b1-825fe62f62bc)
 
-## Cart Movement
-The cart movement is calculated by getting the initial angle of rotation when a player grabs the cart, then while grabbing the cart, the change in rotation is added to the rotation of the cart. Also, the colliders for all objects inside the cart are turned off to improve performance.
+* ## Cart Movement
+   The cart movement is calculated by getting the initial angle of rotation when a player grabs the cart, then while grabbing the cart, the change in 
+   rotation is added to the rotation of the cart. Also, the colliders for all objects inside the cart are turned off to improve performance.
 
-
+  ```
     void OnGrab(SelectEnterEventArgs args)
     {
         // Optional: Save initial grab rotation if needed for more complex rotation handling
@@ -55,6 +56,3 @@ The cart movement is calculated by getting the initial angle of rotation when a 
             transform.rotation = Quaternion.Slerp(transform.rotation, newRotation, Time.fixedDeltaTime * rotationDampening);
         }
     }
-
-
-
