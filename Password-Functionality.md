@@ -1,0 +1,1 @@
+With using Playerprefs, we were able to get a working password functionality going for each new player that is added to the game. Along with that, we even added a "password check" that the player has to input to double check and make sure the password matches.
